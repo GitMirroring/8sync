@@ -91,7 +91,11 @@ EXTRA_DIST = 						\
 	demos/ircbot.scm				\
 	demos/actors/botherbotherbother.scm		\
 	demos/actors/simplest-possible.scm		\
-	demos/actors/robotscanner.scm
+	demos/actors/robotscanner.scm			\
+	demos/websocket/8s-client.scm			\
+	demos/websocket/8s-server.scm			\
+	demos/websocket/ws-client.js			\
+	demos/websocket/ws-server.js
 
 
 ## Make changelog on demand
