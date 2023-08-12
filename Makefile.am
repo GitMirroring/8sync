@@ -53,6 +53,7 @@ SOURCES =  \
 	8sync/ports.scm					\
 	8sync/rmeta-slot.scm				\
 	8sync/contrib/base64.scm			\
+	8sync/contrib/irc.scm				\
 	8sync/contrib/sha-1.scm				\
 	8sync/systems/irc.scm				\
 	8sync/systems/web.scm				\
