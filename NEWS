@@ -8,6 +8,27 @@
 : permitted in any medium without royalty provided the copyright notice
 : and this notice are preserved.
 
+* 8sync 0.5.0
+
+** Updated irc-bot actor
+
+Irc-bot now uses code from (snuik irc) for proper parsing of IRC
+messages and has an updated `handle-message' api that takes an
+<irc:message> record.  The `handle-line/handle-misc-input' handlers
+are still available and will be removed afer 0.5.0.
+
+
+** Websocket client actor
+
+New websocket code, courtesy David Thompson's work on guile-websocket.
+Currently this code is snarfed straight into 8sync; in the future
+8sync may use guile-websocket as an independent library.
+
+** Some MinGW support
+
+Use of SIGPIPE and /dev/urandom is avoided when building for MinGW.
+
+
 * 8sync 0.4.2
 
 AKA, 8sync FOSDEM edition!  Contains all the code necessary to run
